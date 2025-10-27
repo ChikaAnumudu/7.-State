@@ -1,0 +1,19 @@
+body {
+    background-color: cadetblue;
+    text-align: center;
+}
+.container {
+    margin: 10rem;
+}
+h1 {
+    background: green;
+    padding: 12px;
+    border-radius: 20px;
+    color: white;
+}
+button {
+    padding: 30px;
+    border-radius: 20px;
+    background: blue;
+    color: white;
+}
